@@ -1,7 +1,7 @@
 module.exports = {
   title: 'Elite Bot Documentation',
   tagline: 'Hi there! Elite Bot is a highly customisable and feature-packed Multipurpose Verfied Discord Bot! 👋',
-  url: 'https://ThatGuyJacobee.github.io',
+  url: 'https://elite-bot.com',
   baseUrl: '/',
   onBrokenLinks: 'throw',
   markdown: {
